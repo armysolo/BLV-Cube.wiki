@@ -22,6 +22,9 @@ There is an option to purchase the kit with triple Z. They decided to offer the 
 
 A triple Z addon has been discussed and is currently in development. We are also in the process of designing the Metal Kit V2 but at this time I have no further updates.
 
+# Build Links
+1. [Frame Assembly](https://github.com/armysolo/BLV-Cube/wiki/1.-Frame-Assembly)
+
 # Resources
 
 BLV [Facebook](https://www.facebook.com/groups/BenLevi) page
